@@ -1,0 +1,19 @@
+/catboost_credit_pipeline.joblib
+/catboost_info
+/credit_offer_predictions.csv
+/ensemble_submission.csv
+/final_credit_offer_model.joblib
+/gradient_credit_offer_predictions.csv
+/new_catboost_credit_pipeline.joblib
+/sample_submission.csv
+/xgboost обучение.ipynb
+/xgboost тест.ipynb
+/xgb_credit_pipeline.joblib
+/xgb_predictions.csv
+/ансамбль тест.py
+/ансамбль.py
+/градиентный бустинг обучение copy.ipynb
+/градиентный бустинг обучение.ipynb
+/градиентный бустинг тест.ipynb
+/отклик на кредитный оффер обучение.ipynb
+/отклик на кредитный оффер тест.ipynb
